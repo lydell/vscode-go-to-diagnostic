@@ -1,0 +1,28 @@
+{
+  "name": "go-to-diagnostic",
+  "displayName": "Go To Diagnostic",
+  "description": "Go to the previous or next diagnostic within the file, without any popups, prioritizing the highest severity.",
+  "publisher": "lydell",
+  "repository": "https://github.com/lydell/vscode-go-to-diagnostic",
+  "version": "1.0.0",
+  "engines": {
+    "vscode": "^1.88.0"
+  },
+  "main": "extension.js",
+  "files": [
+    "LICENSE",
+    "extension.js"
+  ],
+  "contributes": {
+    "commands": [
+      {
+        "command": "goToDiagnostic.nextDiagnosticWithoutPopup",
+        "title": "Go to Next Diagnostic (No Popup)"
+      },
+      {
+        "command": "goToDiagnostic.previousDiagnosticWithoutPopup",
+        "title": "Go to Previous Diagnostic (No Popup)"
+      }
+    ]
+  }
+}
